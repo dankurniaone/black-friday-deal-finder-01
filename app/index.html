@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Black Friday 2026</title>
+<meta name="description" content="45 real Black Friday deals, each checked on 27 Nov 2026 at its store, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="brand"><span class="paw">🐾</span> DealHound</p>
+    <p class="tagline">Black Friday 2026 &middot; sniffing out the real bargains</p>
+    <dl class="stats">
+      <div><dt>Deals checked</dt><dd id="stat-deals">–</dd></div>
+      <div><dt>New lows</dt><dd id="stat-lows">–</dd></div>
+      <div><dt>Average discount</dt><dd id="stat-avg">–</dd></div>
+      <div><dt>Total you could save</dt><dd id="stat-saved">–</dd></div>
+    </dl>
+  </div>
+</header>
+<div class="wrap">
+  <section class="controls" aria-label="Find a deal">
+    <label class="search-label">Search <input id="search" type="search" placeholder="Try “AirPods”, “TV”, “Dyson”…"></label>
+    <div id="cat-chips" class="chips" role="group" aria-label="Category"></div>
+    <div class="selects">
+      <label>Store <select id="store-sel"></select></label>
+      <label>Discount <select id="min-sel">
+        <option value="0">Any discount</option>
+        <option value="30">30% off or more</option>
+        <option value="50">50% off or more</option>
+        <option value="60">60% off or more</option>
+      </select></label>
+      <label>Sort <select id="sort-sel"></select></label>
+      <label class="lows"><input id="lows-only" type="checkbox"> New lows only</label>
+    </div>
+  </section>
+  <main id="app"></main>
+  <footer>
+    <p><strong>How this board was made.</strong> Every price on it was read by the agent that built this site on Black Friday itself, Friday 27 November 2026, at the store named or in a deals source that names the store. Each card says when its price was checked and where it was read. Nothing here is invented: a deal appears only because a store or a source showed it. Prices move fast on the day — check the store before you pay.</p>
+    <p><strong>What the verdicts mean.</strong> NEW LOW is the lowest price ever tracked for that product. STRONG DEAL is a deep cut worth acting on. FAIR DEAL is a real discount, nothing special. ROUTINE SALE is a small cut dressed up as a sale — the MacBook Neo is on this board as the example, because an honest finder shows the weak ones too.</p>
+    <p>DealHound is an independent finder, not a store. Store links go to the stores; DealHound takes no cut. All prices in US dollars, checked 27 Nov 2026, 08:00 UTC.</p>
+  </footer>
+</div>
+</body>
+</html>
